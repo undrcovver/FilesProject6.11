@@ -34,6 +34,7 @@ public:
             cout << temp << " ";
         }
         file_read.close();
+        
     }
 
 
